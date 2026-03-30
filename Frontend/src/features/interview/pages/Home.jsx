@@ -16,7 +16,7 @@ const Home = () => {
     const handleGenerateReport = async () => {
         const resumeFile = resumeInputRef.current.files[0]
         const data = await generateReport({ resume: resumeFile, selfDescription, jobDescription })
-        navigate(`/interview/${data._id}`)
+        navigate(`/interview/${data?.interviewReport._id}`)
     }
 
         if (loading) {

@@ -1,4 +1,6 @@
+
 const mongoose = require('mongoose');
+const usermodel = require('./user.model'); // Ensure usermodel is required for ref
 
 
 const technicalQuestionSchema = new mongoose.Schema({

@@ -25,7 +25,7 @@ Projects:
    - Built frontend using React and backend APIs using Node.js
 
 Experience:
-- Software Development Intern, TechNova Solutions (May 2025 – July 2025)
+- Software Development Intern, TechNova Solutions (May 2025 - July 2025)
   - Developed REST APIs and improved backend performance by 25%
   - Collaborated with frontend team for feature integration
 
@@ -35,9 +35,7 @@ Certifications:
 `
 
 const selfDescription = ` I am a motivated and detail-oriented Computer Engineering student with a strong interest in full-stack development and AI-based applications. I enjoy solving complex problems using data structures and algorithms and have hands-on experience building scalable web applications using the MERN stack.
-
 I have worked on multiple real-world projects including an AI-powered resume builder and a distributed hospital management system. I am particularly interested in combining AI with practical applications to create impactful solutions.
-
 I am a quick learner, adaptable, and enjoy working in collaborative environments. My goal is to secure a software development role where I can contribute to meaningful projects while continuously improving my technical and problem-solving skills.`
 
 const jobDescription = `
