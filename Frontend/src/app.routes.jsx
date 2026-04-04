@@ -4,16 +4,17 @@ import Register from './features/auth/pages/Register';
 import Protected from './features/auth/components/protected';
 import Home from './features/interview/pages/Home';
 import Interview from './features/interview/pages/interview';
+import AuthCheck from './features/auth/components/authcheck';
 
 
 export const router = createBrowserRouter([
     {
         path: '/login',
-        element: <Login />
+        element:<AuthCheck> <Login /></AuthCheck>
     },
     {
         path: '/register',
-        element: <Register />
+        element: <AuthCheck> <Register /></AuthCheck>
     },
     {
         path: '/',

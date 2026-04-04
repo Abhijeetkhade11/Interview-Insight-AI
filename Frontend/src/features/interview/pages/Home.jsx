@@ -3,6 +3,7 @@ import "../style/home.scss"
 import {useInterview} from '../hooks/useInterview'
 import { useState } from 'react'
 import { useNavigate } from 'react-router'
+import Navbar from '../../auth/components/navbar'
 
 const Home = () => {
     const { report ,loading , generateReport , reports} = useInterview()
@@ -28,8 +29,9 @@ const Home = () => {
     }
 
     return (
+        
         <div className='home-page'>
-
+            <Navbar />
             {/* Page Header */}
             <header className='page-header'>
                 <h1>Create Your Custom <span className='highlight'>Interview Plan</span></h1>
