@@ -477,3 +477,49 @@ $severity-low: #3fb950;
         border-color: rgba($severity-low, 0.25);
     }
 }
+
+// ── Practice CTA ─────────────────────────────────────────────────────────────
+.practice-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    background: rgba($accent, 0.05);
+    border: 1px dashed rgba($accent, 0.3);
+    border-radius: 1rem;
+    text-align: center;
+
+    h3 {
+        font-size: 1rem;
+        font-weight: 700;
+        color: $text-primary;
+        margin: 0;
+    }
+
+    p {
+        font-size: 0.8rem;
+        color: $text-muted;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .accent-button {
+        background: $accent;
+        color: white;
+        border: none;
+        padding: 0.75rem 1rem;
+        border-radius: 0.75rem;
+        font-weight: 600;
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.2s;
+
+        &:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.1);
+        }
+    }
+}

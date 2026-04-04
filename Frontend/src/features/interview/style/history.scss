@@ -1,0 +1,209 @@
+// Variables from home.scss for consistency
+$bg-page:        #0d1117;
+$bg-card:        #161b22;
+$bg-panel:       #1c2230;
+$border-color:   #2a3348;
+$text-primary:   #e6edf3;
+$text-muted:     #7d8590;
+$accent:         #ff2d78;
+
+.history-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: $bg-page;
+    padding-top: 5rem;
+}
+
+.history-content {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.history-header {
+    h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .highlight { color: $accent; }
+    p { color: $text-muted; font-size: 1.1rem; }
+}
+
+.history-filters {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    background: $bg-card;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid $border-color;
+
+    .search-bar {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        background: $bg-panel;
+        padding: 0.6rem 1rem;
+        border-radius: 0.75rem;
+        border: 1px solid $border-color;
+        color: $text-muted;
+
+        input {
+            background: transparent;
+            border: none;
+            color: $text-primary;
+            width: 100%;
+            outline: none;
+            &::placeholder { color: $text-muted; }
+        }
+    }
+
+    .filter-button, .sort-button {
+        background: $bg-panel;
+        border: 1px solid $border-color;
+        color: $text-primary;
+        padding: 0.6rem 1rem;
+        border-radius: 0.75rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: border-color 0.2s;
+
+        &:hover { border-color: $accent; }
+    }
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    .history-item {
+        background: $bg-card;
+        border: 1px solid $border-color;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        transition: transform 0.2s, border-color 0.2s;
+
+        &:hover {
+            transform: scale(1.01);
+            border-color: $accent;
+        }
+
+        @media (max-width: 768px) {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1.5rem;
+        }
+
+        .item-main {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+
+            .item-icon {
+                width: 56px;
+                height: 56px;
+                background: rgba($accent, 0.1);
+                color: $accent;
+                border: 1px solid rgba($accent, 0.2);
+                border-radius: 1rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .item-details {
+                h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.4rem; color: $text-primary; }
+                .item-meta {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.75rem;
+                    color: $text-muted;
+                    font-size: 0.85rem;
+                    
+                    .dot { color: $border-color; }
+                }
+            }
+        }
+
+        .item-stats {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+
+            @media (max-width: 768px) {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .item-score {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                .score-label { font-size: 0.75rem; color: $text-muted; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.2rem; }
+                .score-value {
+                    font-size: 1.5rem;
+                    font-weight: 800;
+                    
+                    &.high { color: #10b981; }
+                    &.mid { color: #f59e0b; }
+                }
+            }
+
+            .item-action {
+                display: flex;
+                align-items: center;
+                gap: 1.5rem;
+
+                .practice-btn {
+                    background: transparent;
+                    border: 1px solid $accent;
+                    color: $accent;
+                    padding: 0.6rem 1.25rem;
+                    border-radius: 0.75rem;
+                    font-weight: 600;
+                    font-size: 0.9rem;
+                    cursor: pointer;
+                    transition: background 0.2s, color 0.2s;
+
+                    &:hover {
+                        background: $accent;
+                        color: white;
+                    }
+                }
+
+                .arrow { color: $text-muted; opacity: 0.5; }
+            }
+        }
+    }
+}
+
+.empty-state {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: $bg-card;
+    border-radius: 1.5rem;
+    border: 1px dashed $border-color;
+
+    p { color: $text-muted; margin-bottom: 1.5rem; font-size: 1.1rem; }
+    button {
+        background: $accent;
+        color: white;
+        border: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 0.75rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+}

@@ -51,13 +51,11 @@ async function getInterviewReportController(req, res){
 
 
 async function getAllInterviewReportsController(req, res) {
-    const interviewReports = await interviewReportModel.find({ user: req.userId }).sort({ createdAt: -1 }).select("-resume -selfDescription -jobDescription -__v -technicalQuestions -behavioralQuestions -skillGaps -preparationPlan")
-    if (!interviewReports) {
-        return res.status(404).json({ message: "No interview reports found for the user" , success : false })
-    }
+    const interviewReports = await interviewReportModel.find({ user: req.userId }).sort({ createdAt: -1 }).select("-resume -selfDescription -jobDescription -__v")
+    
     res.status(200).json({
         message: "Interview reports fetched successfully.",
-        interviewReports
+        interviewReports: interviewReports || []
     })
 }
 
